@@ -30,7 +30,7 @@ At this point, you need to create a new campaign, upload your banners and choose
 
 All events are balanced on an hourly basis, and payments are made instantly, which helps optimising campaign settings.
 
-## How to use the Demo – Publishers
+## How to use the Demo - Publishers
 
 Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to define a site you want to place banners on and then determine the ad unit. The last thing you need to do is to generate the code and place it on your website.
 
