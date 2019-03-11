@@ -52,7 +52,7 @@ The generated code must be copied and pasted on your website in a place of your 
 
 ## How to place an Ad Unit on a Wordpress website
 
-The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) designed for WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
+The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) for WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
 
 The installation is very simple. You just need to go to Your Website -> Plugins -> Add New, search for "Adshares" and click "Install Now". There is also an [alternative installation](https://wordpress.org/plugins/adshares/#installation) for those who prefer to use Composer. 
 
