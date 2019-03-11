@@ -42,7 +42,7 @@ Payments from advertisers are made on an hourly basis, which lets the publisher 
 
 First, it is necessary to add at least one site on which ads will be displayed. To do so you need to hit the "Add new site" button in the upper right corner of the Publisher module and follow instructions. Once the site is added, it becomes visible on the bottom of the main dashboard. 
 
-To get the code to be placed on your website you need to click the website name and then "Get code" button. 
+To get the code to be placed on your website you need to click the website name and then the "Get code" button. 
 
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo1.png)
 
@@ -52,7 +52,7 @@ The generated code must be copied and pasted on your website in a place of your 
 
 ## How to place an Ad Unit on a Wordpress website
 
-The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) dedicated to WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
+The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) designed for WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
 
 The installation is very simple. You just need to go to Your Website -> Plugins -> Add New, search for "Adshares" and click "Install Now". There is also an [alternative installation](https://wordpress.org/plugins/adshares/#installation) for those who prefer to use Composer. 
 
