@@ -1,6 +1,6 @@
 ## Introduction
 
-Advertising Ecosystem Demo (http://adshar.es/demo) was published in January 2019. It is a demo of key components of the Adshares ecosystem that features a user-friendly web interface. There are two panels available - one for advertisers and one for publishers. The selection dropdown is available in the upper left corner. Each of the panels offers a wide range of settings and options. Both, the advertisers and the publishers, also have access to history, as well as to e-mail and password settings. 
+Advertising Ecosystem Demo (http://adshar.es/demo) was published in January 2019. It is a demo of key components of the Adshares ecosystem that features a user-friendly web interface. There are two panels available - one for advertisers and one for publishers. The selection dropdown is available in the upper left corner. Each of the panels offers a wide range of settings and options. Both, the advertisers and the publishers, also have access to history, as well as to e-mail and password settings. 
 
 There is also a demo website (http://adshar.es/demosite), which showcases how banners can be displayed on publishers' sites, depending on a device and window size. 
 
@@ -8,7 +8,7 @@ There is also a demo website (http://adshar.es/demosite), which showcases how ba
 
 ### Advertiser module ###
 
-Defining campaigns, setting campaign budget and targeting. Before launching a campaign, the advertiser has to transfer ADS to the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
+Defining campaigns, setting campaign budget and targeting. Before launching a campaign the advertiser has to transfer ADS to the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
 
 ### Publisher module ###
 
