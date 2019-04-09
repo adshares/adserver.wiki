@@ -1,0 +1,1 @@
+Please follow instructions found here: https://github.com/adshares/installer
