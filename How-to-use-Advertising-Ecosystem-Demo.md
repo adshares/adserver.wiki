@@ -44,7 +44,7 @@ First, it is necessary to add at least one site on which ads will be displayed. 
 
 To get the code to be placed on your website you need to click the website name and then the "Get code" button. 
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 
 The generated code must be copied and pasted on your website in a place of your choice. 
 
