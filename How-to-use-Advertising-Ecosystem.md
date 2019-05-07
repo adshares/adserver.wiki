@@ -40,17 +40,26 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 
 ## How to use the AdServer – instruction for Publishers
 
-Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button and define the site you want to place banners on. Once you enter all the required information, you have to set filtering and select the ad unit size. After you hit the "Publish site" button you can either move on to ad classification or generate code to be placed on the website. 
+Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
 
-If you want to select banners you want to display on your site, click the name of the site you have just added and choose "Select banners for approval". After you are done, you can generate the code. 
+![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.png)
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo1.png)
+Once you enter all the required data, you can set filtering and select the ad unit size. 
 
-If you want to generate code instantly, click the name of the site you have just added, scroll down and hit the “Get code” button, which is located in the Ad Unit list. Copy the code and place in on your website. 
+![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.png)
 
+After you hit the "Publish site" button go to the main Publisher dashboard, click the "Select banners for approval" button located in the upper right corner, and accept banners you wish to display on your site. **It's an important step - please make sure to accept banners you want to display.**
+
+![Step3](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher3.png)
+
+The selection procedure described above refers to the Global Classification (it applies to all your sites). You can also select banner ads independently for each of your sites. To do so, go to the main Publisher dashboard, click the website name, then the "Select banners for approval" button and follow the same procedure. In such case, the classification will apply to the selected website only.
+
+![Step4](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher4.png)
+
+As soon as you are done with the banner selection, click the website name in the main Publisher dashboard, then the "Get code" button, copy the generated code and place it on your website.
+
+![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.png)
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo2.png)
-
-In case you placed your code on more than one website you can manage all sites from "My sites" page. There is also "My ad-units" page where you generate code based on banner dimensions.
 
 Payments from advertisers are made on hourly basis, which lets the publisher see immediate effects of campaigns and withdraw funds right away.
 
