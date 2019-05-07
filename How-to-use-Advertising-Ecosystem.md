@@ -42,23 +42,23 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 
 Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
 
-![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.png)
+![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
 Once you enter all the required data, you can set filtering and select the ad unit size. 
 
-![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.png)
+![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.jpg)
 
 After you hit the "Publish site" button go to the main Publisher dashboard, click the "Select banners for approval" button located in the upper right corner, and accept banners you wish to display on your site. **It's an important step - please make sure to accept banners you want to display.**
 
-![Step3](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher3.png)
+![Step3](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher3.jpg)
 
 The selection procedure described above refers to the Global Classification (it applies to all your sites). You can also select banner ads independently for each of your sites. To do so, go to the main Publisher dashboard, click the website name, then the "Select banners for approval" button and follow the same procedure. In such case, the classification will apply to the selected website only.
 
-![Step4](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher4.png)
+![Step4](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher4.jpg)
 
 As soon as you are done with the banner selection, click the website name in the main Publisher dashboard, then the "Get code" button, copy the generated code and place it on your website.
 
-![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.png)
+![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
 Payments from advertisers are made on hourly basis, which lets the publisher see immediate effects of campaigns and withdraw funds right away.
