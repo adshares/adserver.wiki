@@ -44,11 +44,11 @@ First, it is necessary to add at least one site on which ads will be displayed. 
 
 To get the code to be placed on your website you need to click the website name and then the "Get code" button. 
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo1.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.png)
 
 The generated code must be copied and pasted on your website in a place of your choice. 
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo2.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
 ## How to place an Ad Unit on a Wordpress website
 
@@ -58,6 +58,6 @@ The installation is very simple. You just need to go to Your Website -> Plugins 
 
 Once the plugin is installed, all you need to do is type in https://demo.adshares.net as "Server URL", log in into your Adshares account using your registration credentials, and select which ad units will be displayed. The plugin supports various options for position and visibility. 
 
-![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/demo3.png)
+![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/wordpress.png)
 
 In case of high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be in interested in such a plugin, please get in touch with us.   
