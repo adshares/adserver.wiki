@@ -59,7 +59,7 @@ The selection procedure described above refers to the Global Classification (it 
 As soon as you are done with the banner selection, click the website name in the main Publisher dashboard, then the "Get code" button, copy the generated code and place it on your website.
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.png)
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/demo2.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
 Payments from advertisers are made on hourly basis, which lets the publisher see immediate effects of campaigns and withdraw funds right away.
 
@@ -71,6 +71,6 @@ The installation is very simple. You just need to go to Your Website -> Plugins 
 
 Once the plugin is installed, all you need to do is type in AdServer url address as "Server URL", log in into your Adshares account using your registration credentials, and select which ad units will be displayed. The plugin supports various options for position and visibility.
 
-![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/demo3.png)
+![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/wordpress.png)
 
 In case of high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be in interested in such a plugin, please get in touch with us.   
