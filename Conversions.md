@@ -1,40 +1,40 @@
 ## Conversion link
 
-The crucial part of conversion is to inform that conversion happened.
-This can be done by making a HTTP request to adserver.
-The common way to do it is to create an image element on the page.
-This image is usually a 1x1 px gif, which points to adserver resource.
-The other option is to make direct API call.
+A crucial part of conversion is passing information that the conversion took place.
+This can be achieved by making a HTTP request to the adserver.
+The common way to do it is to create an image element on a site.
+This image is usually a 1x1 px gif, which points to an adserver resource.
+The other option is to make a direct API call.
 
-Each conversion has unique conversion link.
+Each conversion has a unique conversion link.
 
-In *basic mode* link does not have any parameters.
-This link could be used as src attribute of <img> HTML element.
+In *the basic mode*, the link does not have any parameters.
+Such a link could be used as an src attribute of a HTML element.
 It could be used only once per impression.
 
-Below is presented a sample link.
+Here’s a sample link.
 ```
 http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif
 ```
 
-In *advance mode* link has placeholders which should be filled.
+In *the advanced mode*, the link has placeholders that should be filled.
 
-Below is presented a sample link.
+Here’s a sample link.
 ```
 http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature
 ```
 
 Parameters:
-- value - how much conversion is worth in dollars. This parameter is optional, if value was defined during conversion 
+- value - how much the conversion is worth in US Dollars. This parameter is optional if the value was defined during the conversion
 - nonce - unique random value, which is used to distinguish two conversions of the same type
-- ts - timestamp of conversion creation
-- sig - signature of passed parameters
+- ts – the timestamp of the conversion creation
+- sig – the signature of passed parameters
 
-## Preparation of the conversion link in advanced mode
+## Preparation of the conversion link in the advanced mode
 
 ### Helper methods
 
-Function `urlSafeBase64Encode` encodes data to base64 format and replaces characters which are forbidden in URL.
+The  `urlSafeBase64Encode` function encodes data to base64 format and replaces characters that are not allowed in the URL.
 ```
 public static function urlSafeBase64Encode($string): string
 {
@@ -54,7 +54,7 @@ public static function urlSafeBase64Encode($string): string
 }
 ```
 
-Function `urlSafeBase64Decode` is reverse to `urlSafeBase64Encode`. It replaces non standard base64 characters and decodes base64 string.
+The `urlSafeBase64Decode` function is a reverse function to the `urlSafeBase64Encode`. It replaces non-standard base64 characters and decodes base64 string.
 ```
 public static function urlSafeBase64Decode(string $string): string
 {
@@ -74,16 +74,16 @@ public static function urlSafeBase64Decode(string $string): string
 }
 ```
 
-### Generating conversion link
+### Generating the conversion link
 
-Below is code which generates conversion link.
-This link must be generated for each conversion event. 
+Here’s a piece of code that generates the conversion link.
+This link must be generated for each conversion event.
 ```
 private const CONVERSION_LINK_TEMPLATE = 'http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature';
 private const CONVERSION_SECRET = 'gKH9a3UDEGn7F71NOWfuvw';
 
 /**
- * @param string $value conversion value in dollars. If decimal part is needed, it should be separated with a dot
+ * @param string $value conversion value in US Dollars. If decimal part is needed, it should be separated with a dot
  *
  * @return string conversion link
  * @throws \Exception when function random_bytes is not available
@@ -117,13 +117,10 @@ private function generateLink(string $value = ''): string
 }
 ```
 
-The constants `CONVERSION_LINK_TEMPLATE` and `CONVERSION_SECRET` should be read from conversion definition.
+The `CONVERSION_LINK_TEMPLATE` and `CONVERSION_SECRET` constants should be read from the conversion definition.
 They are unique for each conversion.
-Parameter `$value` is optional, if was defined in conversion.
+The `$value` parameter is optional, in case it was defined in the conversion.
 
-### Direct api call
+### Direct API call
 
-The direct api call from advertiser backend to adserver needs another parameter `cid`.
-The `cid` parameter can be obtained during first user visit on the advertiser page.
-It is advertiser responsibility to store `cid` and connect it with proper user.
-The `cid` parameter should be attached to other GET parameters of advanced conversion link.
+The direct API call from the advertiser’s backend to the adserver needs another parameter: cid. The cid parameter can be obtained during the first user visit on the advertiser’s site. It is the advertiser’s responsibility to store cid and connect it with a proper user. The cid parameter should be attached to other GET parameters of the advanced conversion link.
