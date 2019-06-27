@@ -8,7 +8,7 @@ The other option is to make a direct API call.
 
 Each conversion has a unique conversion link.
 
-In *the basic mode*, the link does not have any parameters.
+In the *basic mode*, the link does not have any parameters.
 Such a link could be used as an src attribute of a HTML element.
 It could be used only once per impression.
 
@@ -17,7 +17,7 @@ Here’s a sample link.
 http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif
 ```
 
-In *the advanced mode*, the link has placeholders that should be filled.
+In the *advanced mode*, the link has placeholders that should be filled.
 
 Here’s a sample link.
 ```
@@ -123,4 +123,7 @@ The `$value` parameter is optional, in case it was defined in the conversion.
 
 ### Direct API call
 
-The direct API call from the advertiser’s backend to the adserver needs another parameter: cid. The cid parameter can be obtained during the first user visit on the advertiser’s site. It is the advertiser’s responsibility to store cid and connect it with a proper user. The cid parameter should be attached to other GET parameters of the advanced conversion link.
+The direct API call from the advertiser’s backend to the adserver needs another parameter: `cid`.
+The `cid` parameter can be obtained during the first user visit on the advertiser’s site.
+It is the advertiser’s responsibility to store `cid` and connect it with a proper user.
+The `cid` parameter should be attached to other GET parameters of the advanced conversion link.
