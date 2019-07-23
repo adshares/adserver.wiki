@@ -96,7 +96,7 @@ private function generateLink(string $value = ''): string
     $timestamp = time();
 
     $signature = Utils::urlSafeBase64Encode(
-        hash('sha512', $uuid.Utils::urlSafeBase64Decode($nonce).$timestamp.$value.self::CONVERSION_SECRET, true)
+        hash('sha256', $uuid.Utils::urlSafeBase64Decode($nonce).$timestamp.$value.self::CONVERSION_SECRET, true)
     );
 
     return str_replace(
