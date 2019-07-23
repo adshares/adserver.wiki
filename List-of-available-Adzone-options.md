@@ -6,7 +6,7 @@ Adzone options can be provided by adding `data-options` attribute to zone HTML c
 
 If adzone options makes adshares ads unavailable backfill/fallback code will be displayed.
 
-*Examples
+## Example
 ```html
 <script src="http://example.com/-/find.js" async></script>
 
