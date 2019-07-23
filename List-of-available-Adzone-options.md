@@ -16,7 +16,7 @@ If adzone options makes adshares ads unavailable backfill/fallback code will be 
     <style type="app/backfill">      
         <!-- Render this code in other conditions -->
         <script async src="https://other.adnetwork.example.com/ads.js"></script>
-        <div class="otherAdnetwork" data-zone="C-217445a0038c1c1d2e"></div>
+        <div class="otherAdnetwork" data-zone="C-112233445566"></div>
         <!-- End of fallback/backfill code -->
     </style>
 </div>
