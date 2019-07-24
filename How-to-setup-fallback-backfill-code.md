@@ -21,3 +21,16 @@ Adshares could not be able to serve ads either because adserver is unavailable o
 </div>
 ````
  
+Backfill code can also be simply put inside html comment
+```html
+<script src="http://example.com/-/find.js" async></script>
+
+<!-- Serve only for adblock users -->
+<div class="xaabbccddeeff" data-options="adblock_only" data-zone="018ac5d9e1eb426abb20bbd52ce7911d" style="width:728px;height:90px;display: block;margin: 0 auto">   
+    <!-- 
+    <script async src="https://other.adnetwork.example.com/ads.js"></script>
+    <div class="otherAdnetwork" data-zone="C-217445a0038c1c1d2e"></div>
+    -->
+</div>
+````
+ 
