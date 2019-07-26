@@ -9,8 +9,8 @@ Adshares could not be able to serve ads either because adserver is unavailable o
 ```html
 <script src="http://example.com/-/find.js" async></script>
 
-<!-- Serve only for adblock users with minimum expected CPM of $1.5 -->
-<div class="xaabbccddeeff" data-options="adblock_only,min_cpm=1.5" data-zone="018ac5d9e1eb426abb20bbd52ce7911d" style="width:728px;height:90px;display: block;margin: 0 auto">
+<!-- Serve only for adblock users -->
+<div class="xaabbccddeeff" data-options="adblock_only" data-zone="018ac5d9e1eb426abb20bbd52ce7911d" style="width:728px;height:90px;display: block;margin: 0 auto">
     <!--  style tag is only a container --> 
     <style type="app/backfill">      
         <!-- Render this code in other conditions -->
