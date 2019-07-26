@@ -2,7 +2,7 @@ Adzone options can be provided by adding `data-options` attribute to zone HTML c
 
 `adblock_only` - Serve adshares ads only when adblock is present
 
-`min_cpm={value}` - Server adshares ads only when expected CPM is at least `{value}`
+`min_cpm={value}` - Server adshares ads only when expected CPM is at least `{value}` **Not supported yet!**
 
 If adzone options makes adshares ads unavailable backfill/fallback code will be displayed.
 
