@@ -13,7 +13,7 @@ Fallback code should be put inside zone div enclosed in html comment
 <div class="xaabbccddeeff" data-options="adblock_only" data-zone="018ac5d9e1eb426abb20bbd52ce7911d" style="width:728px;height:90px;display: block;margin: 0 auto">   
     <!--backfill
     <script async src="https://other.adnetwork.example.com/ads.js"></script>
-    <div class="otherAdnetwork" data-zone="C-217445a0038c1c1d2e"></div>
+    <div class="otherAdnetwork" data-zone="C-12345678"></div>
     -->
 </div>
 ````
@@ -27,7 +27,7 @@ If using html comments is not possible backfill can be put instide `<style>` tag
     <style type="app/backfill">      
         <!-- Render this code in other conditions -->
         <script async src="https://other.adnetwork.example.com/ads.js"></script>
-        <div class="otherAdnetwork" data-zone="C-217445a0038c1c1d2e"></div>
+        <div class="otherAdnetwork" data-zone="C-12345678"></div>
         <!-- End of fallback/backfill code -->
     </style>
 </div>
