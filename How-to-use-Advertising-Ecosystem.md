@@ -73,4 +73,23 @@ Once the plugin is installed, all you need to do is type in AdServer url address
 
 ![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/wordpress.png)
 
-In case of high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be in interested in such a plugin, please get in touch with us.   
+In case of high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be in interested in such a plugin, please get in touch with us.  
+
+## How to withdraw ADS coins from the platform
+
+If you want to withdraw funds from the platform account you need to:
+*	Log in to the platform 
+*	Select “Billing & Payments” from the dropdown menu in the upper right corner
+*	Click the “Withdraw Funds” button
+*	Enter the ADS account address you want to send your funds to. Please double-check if the address is correct
+*	Enter the amount you want to withdraw
+*	Add a message if necessary (e.g. when transferring funds to exchanges)
+*	Click the “Withdraw” button
+
+The transfer should take up to 15 min. It may take longer in case you’re sending your funds to an exchange. 
+
+
+***
+
+**Please remember that it is necessary to include a message when transferring ADS coins TO a cryptocurrency exchange. The message to be copy-pasted is always provided by the exchange – please see a relevant part of the deposit section on your trading platform. It is not necessary to include a message when transferring ADS coins to your ADS Wallet or your ADS account on the platform.**
+ 
