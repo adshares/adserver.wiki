@@ -5,7 +5,9 @@ If you are already cooperating with other ad networks (e.g. Coinzilla, Cointraff
 
 ## Here’s how it works:
 
-Adshares ad units can be integrated with your site to serve part of the traffic (e.g. only adblock traffic, or traffic below specific CPM rate). Once you implement the code, Adshares ad unit becomes the primary one, and other ad network’s ad unit becomes the fallback one. For instance, Adshares ad unit can be used to serve adblock traffic using the `adblock_only` option. In case this option is used, the backfill code (i.e. other ad network’s ad unit) will be rendered for every user who is NOT using an ad blocker.
+Adshares ad units can be integrated with your site to serve part of the traffic (e.g. adblock traffic only). Once you implement the code, Adshares ad unit becomes the primary one, and other ad network’s ad unit becomes the fallback one. 
+
+For instance, Adshares ad unit can be used to serve adblock traffic using the `adblock_only` option. In case this option is used, the backfill code (i.e. other ad network’s ad unit) will be rendered for every user who is NOT using an ad blocker. Implementing Adshares code on your site will not affect your revenue from other ad networks in any way.
 
 [List of available adzone options](https://github.com/adshares/adserver/wiki/List-of-available-Adzone-options)
 
