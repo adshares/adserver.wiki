@@ -1,11 +1,16 @@
-Adshares adunits can be integrated to serve only a portion of the traffic. You can fallback to other ad networks if Adshares  cannot serve ads at the time.
+Adshares network can help you monetize your adblock traffic. Our solution can also increase your revenue based on regular traffic.
 
-Adshares could not be able to serve ads either because adserver is unavailable or because adzone options prevents it from finding ads. For example adunit can be used only to serve adblock traffic with `adblock_only` option. In this situation backfill code will be rendered for every user that is NOT using adblock.
+If you are already cooperating with other ad networks (e.g. Coinzilla, Cointraffic, Propeller Ads) you can use Adshares as an additional source of revenue. What’s important, you’ll be able to use Adshares simultaneously with other ad networks. 
+
+
+## Here’s how it works:
+
+Adshares ad units can be integrated with your site to serve part of the traffic (e.g. only adblock traffic, or traffic below specific CPM rate). Once you implement the code, Adshares ad unit becomes the primary one, and other ad network’s ad unit becomes the fallback one. For instance, Adshares ad unit can be used to serve adblock traffic using the `adblock_only` option. In case this option is used, the backfill code (i.e. other ad network’s ad unit) will be rendered for every user who is NOT using an ad blocker.
 
 [List of available adzone options](https://github.com/adshares/adserver/wiki/List-of-available-Adzone-options)
 
 ## Example
-Fallback code should be put inside zone div enclosed in html comment
+The fallback code (i.e. other ad network’s ad unit) should be placed inside the zone div enclosed in the HTML comment.
 ```html
 <script src="http://example.com/-/find.js" async></script>
 
@@ -17,7 +22,7 @@ Fallback code should be put inside zone div enclosed in html comment
     -->
 </div>
 ````
-If using html comments is not possible backfill can be put instide `<style>` tag with type `app/backfill`
+If using HTML comments is not possible, the backfill code can be placed inside the `<style>` tag with the `app/backfill` type.
 ```html
 <script src="http://example.com/-/find.js" async></script>
 
