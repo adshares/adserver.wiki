@@ -40,6 +40,8 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 
 ## How to use the AdServer – instruction for Publishers
 
+**Please be advised that Adshares network supports only https-based sites and our ad units cannot be displayed on sites that do not use https.**
+
 Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
