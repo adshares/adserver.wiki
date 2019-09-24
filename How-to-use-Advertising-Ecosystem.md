@@ -90,6 +90,8 @@ If you want to withdraw funds from the platform account you need to:
 
 The transfer should take up to 15 min. It may take longer in case you’re sending your funds to an exchange. 
 
+[Click here](https://github.com/adshares/ads/wiki/How-to-get-ADS#cryptocurrency-exchanges) to learn more about exchanges supporting ADS coins.
+
 
 ***
 
