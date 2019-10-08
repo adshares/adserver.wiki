@@ -80,7 +80,7 @@ If you want to withdraw funds from the platform account you need to:
 *	Add a message if necessary (e.g. when transferring funds to exchanges)
 *	Click the “Withdraw” button
 
-The transfer should take up to 15 min. It may take longer in case you’re sending your funds to an exchange. 
+Once you send the transfer you will receive a confirmation link via email. Please remember to click the link within one hour, otherwise the withdrawal will be cancelled. Once the transfer is confirmed, it should take up to 15 minutes. It may take longer in case you’re depositing your funds to an exchange. 
 
 [Click here](https://github.com/adshares/ads/wiki/How-to-get-ADS#cryptocurrency-exchanges) to learn more about exchanges supporting ADS coins.
 
