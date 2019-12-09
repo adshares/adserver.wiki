@@ -5,7 +5,7 @@ proxy_cache_path  /tmp/ads-cache  levels=1:2    keys_zone=ads:1m    inactive=24h
 
 server {
     location /main.js {
-        expires 2h;
+        expires 1h;
         proxy_pass https://ADSERVER_DOMAIN/main.js;
         proxy_ssl_server_name on;
         proxy_buffering on;
