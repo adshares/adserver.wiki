@@ -1,7 +1,7 @@
 `/etc/nginx/sites-enabled/YOUR-SITE`
 ```
 # can be put in /etc/nginx/nginx.conf if you use multiple virtual servers
-proxy_cache_path  /tmp/ads-cache  levels=1:2    keys_zone=ADS:1m    inactive=24h  max_size=10m;
+proxy_cache_path  /tmp/ads-cache  levels=1:2    keys_zone=ads:1m    inactive=24h  max_size=10m;
 
 server {
     location /main.js {
@@ -10,7 +10,7 @@ server {
         proxy_ssl_server_name on;
         proxy_buffering on;
 
-        proxy_cache            ADS;
+        proxy_cache            ads;
         proxy_cache_valid      200  1h;
         proxy_cache_use_stale  error timeout invalid_header updating;
     }
