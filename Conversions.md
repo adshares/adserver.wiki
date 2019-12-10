@@ -8,20 +8,21 @@ The other option is to make a direct API call.
 
 Each conversion has a unique conversion link.
 
-In the *basic mode*, the link does not have any parameters.
+In the *basic mode*, the link has only one (optional) parameter _value_.
 Such a link could be used as an src attribute of a HTML element.
 It could be used only once per impression.
 
-Here’s a sample link.
+Here are sample links.
 ```
-http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif
+https://example.com/kw/6d0bd92b28aa4deb811d6f9cf8aff96b.gif
+https://example.com/kw/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=1.2
 ```
 
 In the *advanced mode*, the link has placeholders that should be filled.
 
 Here’s a sample link.
 ```
-http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature
+https://example.com/kw/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature
 ```
 
 Parameters:
@@ -79,7 +80,7 @@ public static function urlSafeBase64Decode(string $string): string
 Here’s a piece of code that generates the conversion link.
 This link must be generated for each conversion event.
 ```
-private const CONVERSION_LINK_TEMPLATE = 'http://localhost:8101/conversion/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature';
+private const CONVERSION_LINK_TEMPLATE = 'https://example.com/kw/6d0bd92b28aa4deb811d6f9cf8aff96b.gif?value=value&nonce=nonce&ts=timestamp&sig=signature';
 private const CONVERSION_SECRET = 'gKH9a3UDEGn7F71NOWfuvw';
 
 /**
