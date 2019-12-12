@@ -5,7 +5,7 @@ We have also created a demo website, which showcases how ad banners can be displ
 
 ## Introduction
 
-Adshares Advertising Ecosystem is the first genuinely decentralized advertising network for programmatic advertising, with AdServers being some of its key components. 
+Adshares Advertising Ecosystem is the first 100% decentralized advertising network for programmatic advertising, with AdServers being some of its key components. 
 
 The first step to join the Adshares network as a publisher or as an advertiser is setting up an account on the AdServer. After registering and logging in there are two panels available - one for advertisers and one for publishers. Each of the panels offers a wide range of settings and options. Both, the advertisers and the publishers, also have access to history, as well as to e-mail and password settings. Apart from AdServers the network consists of components listed and described below. 
 
@@ -30,7 +30,7 @@ Calculating funds. Based on campaign results, the AdPay module decides once per 
 
 ## How to use the AdServer – instruction for Advertisers
 
-First, you need to register on the platform and confirm your registration via email. Before you start a new campaign you have add funds to your account. Simply click the "Add funds" button in the dropdown menu in the top right corner and follow the instructions. If you don't have ADS account yet, click [here](https://github.com/adshares/ads/wiki/How-to-get-ADS). The next step is the selection of Advertiser's dashboard, where you will find all campaign settings.
+First, you need to register on the platform and confirm your registration via email. Before you start a new campaign you have to add funds to your account. Simply click the "Add funds" button in the dropdown menu in the top right corner and follow the instructions. If you don't have ADS account yet, click [here](https://github.com/adshares/ads/wiki/How-to-get-ADS). The next step is the selection of Advertiser's dashboard, where you will find all campaign settings.
 
 The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu it's necessary to enter some basic information, such as campaign name, max CPC/CPM, start/end date, etc. Next, you can set some optional targeting, and move on to creating your ad. It's possible to upload ad banners in HTML or jpg, png, and gif formats.
 
@@ -39,6 +39,8 @@ Your ads will be displayed on our partners' websites. Once your campaign is up a
 All events are balanced on an hourly basis, and payments are made instantly, which helps optimize campaign settings.
 
 ## How to use the AdServer – instruction for Publishers
+
+### How to place an ad unit on a website ###
 
 Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
 
@@ -58,7 +60,7 @@ Please click the site you have just added, then the "Get code" button, copy the 
 
 Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
 
-### How to use pop-up and pop-under ads
+### How to use pop-up and pop-under ads ###
 
 Adding pop-up/pop-under ads option has been implemented as one of the steps in the process of adding a new site. After entering all the basic information and going through the targeting options, the publisher needs to activate pop-up/pop-under ads.
 
@@ -66,7 +68,7 @@ Once the site is added, it is necessary to get the pop-up and/or pop-under ad co
 
 After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
 
-## How to place an Ad Unit on a Wordpress website
+## How to place an ad unit on a Wordpress website
 
 The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) for WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
 
