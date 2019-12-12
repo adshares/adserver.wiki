@@ -40,8 +40,6 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 
 ## How to use the AdServer – instruction for Publishers
 
-**Please be advised that the Adshares network supports only https-based sites and our ad units cannot be displayed on sites that do not use https.**
-
 Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
@@ -50,12 +48,23 @@ Next, you need to select banner ad categories that you don’t want to display o
 
 ![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.jpg)
 
-Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button you will be redirected to the main dashboard. Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
+Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button you will be redirected to the main dashboard. 
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
+
+Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
+
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
 Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
+
+### How to use pop-up and pop-under ads
+
+Adding pop-up/pop-under ads option has been implemented as one of the steps in the process of adding a new site. After entering all the basic information and going through the targeting options, the publisher needs to activate pop-up/pop-under ads.
+
+Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site. After clicking the “Add site” button, the user is redirected to the main dashboard. In order to activate pop-ups or pop-unders it is necessary to click the name of the site that has been just added, then the “Get code” button, copy the code for the pop-up and/or the pop-under and place it on the website.
+
+After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
 
 ## How to place an Ad Unit on a Wordpress website
 
