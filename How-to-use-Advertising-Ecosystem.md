@@ -38,6 +38,11 @@ Your ads will be displayed on our partners' websites. Once your campaign is up a
 
 All events are balanced on an hourly basis, and payments are made instantly, which helps optimize campaign settings.
 
+### How to launch a conversion-based ad campaign
+
+If you want to run an ad campaign based on the CPA model, please refer to the [following instruction](https://github.com/adshares/adserver/wiki/Conversions). 
+
+
 ## How to use the AdServer – instruction for Publishers
 
 ### How to place an ad unit on a website ###
