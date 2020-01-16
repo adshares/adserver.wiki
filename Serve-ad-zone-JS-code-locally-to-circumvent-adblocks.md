@@ -19,3 +19,10 @@ server {
     }
 }
 ```
+
+Then you need to modify adunit code ad replace script src with locally served version e.g.
+```
+<script type="text/javascript" src="https://YOUR-SITE/main.js" async></script>
+OR simply
+<script type="text/javascript" src="/main.js" async></script>
+```
