@@ -42,7 +42,11 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 
 Log in and click the "Deposit funds" button in the dropdown menu in the top right corner. You can either [make a deposit using our native ADS coin](https://github.com/adshares/ads/wiki/How-to-get-ADS), or use NOWPayments service to make a deposit using Bitcoin, Ethereum or one of over 30 other cryptocurrencies. 
 
-If you prefer to make a deposit using ADS coins click the “Deposit funds” button in the dropdown menu in the upper right corner, then the “Deposit ADS” button and follow the instructions. In case you decide to make a deposit using Bitcoin, Ethereum, Litecoin, or one of over 30 other cryptocurrencies, hit the “Deposit with NOWPayments” button. Once you enter the amount you want to deposit and click “Deposit” you will be redirected to [NowPayments.io](https://nowpayments.io). The minimum amount you can deposit is $25, and the maximum is $1000. If you are depositing ADS coins there is no minimum and maximum amount.
+If you prefer to make a deposit using ADS coins click the “Deposit funds” button in the dropdown menu in the upper right corner, then the “Deposit ADS” button and follow the instructions. 
+
+![Deposit ADS](https://raw.githubusercontent.com/wiki/adshares/adserver/NowPayments1.jpg)
+
+In case you decide to make a deposit using Bitcoin, Ethereum, Litecoin, or one of over 30 other cryptocurrencies, hit the “Deposit with NOWPayments” button. Once you enter the amount you want to deposit and click “Deposit” you will be redirected to [NowPayments.io](https://nowpayments.io). The minimum amount you can deposit is $25, and the maximum is $1000. If you are depositing ADS coins there is no minimum and maximum amount.
 
 Please note that it may take up to a few hours to deposit your funds, depending on the cryptocurrency you are using. A notification will be sent via e-mail once the funds have been deposited.
 
