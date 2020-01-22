@@ -14,7 +14,7 @@ The first step to join the Adshares network as a publisher or as an advertiser i
 
 ### Advertiser module ###
 
-Defining campaigns, setting campaign budget and targeting. Before launching a campaign, the advertiser has to deposit ADS coins to the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
+Defining campaigns, setting campaign budget and targeting. Before launching a campaign, the advertiser has to deposit funds the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
 
 ### Publisher module ###
 
