@@ -1,6 +1,6 @@
 **Please note that before using our decentralized advertising ecosystem you can try out the demo version. [Adshares Advertising Ecosystem Demo](https://github.com/adshares/adserver/wiki/How-to-use-Advertising-Ecosystem-Demo) can be used to get familiar with all the features of the platform. It is necessary to join Testnet before using the demo.**
 
-We have also created a demo website, which showcases how ad banners can be displayed on publishers' sites, depending on the device and the screen size.
+We have also created a [demo website](http://adshar.es/demosite), which showcases how ad banners can be displayed on publishers' sites, depending on the device and the screen size.
 
 
 ## Introduction
