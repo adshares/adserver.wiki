@@ -83,8 +83,10 @@ Payments from advertisers are made on an hourly basis, which lets the publisher 
 
 Adding pop-up/pop-under ads option has been implemented as one of the steps in the process of adding a new site. After entering all the basic information and going through the targeting options, the publisher needs to activate pop-up/pop-under ads.
 
+![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup1.jpg)
 Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site. After clicking the “Add site” button, the user is redirected to the main dashboard. In order to activate pop-ups or pop-unders it is necessary to click the name of the site that has been just added, then the “Get code” button, copy the code for the pop-up and/or the pop-under and place it on the website.
 
+![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup2.jpg)
 After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
 
 ## How to place an ad unit on a Wordpress website
