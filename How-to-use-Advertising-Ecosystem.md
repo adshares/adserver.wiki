@@ -30,7 +30,7 @@ Calculating funds. Based on campaign results, the AdPay module decides once per 
 
 ## How to use the AdServer – instruction for Advertisers
 
-First, you need to register on the platform and confirm your registration via an email. Before you start a new campaign, you have to deposit funds to your account. You can make a deposit using our native ADS coin or over 30 other cryptocurrencies, including Bitcoin, Ethereum, and Litecoin. In case you would like to use ADS coins but don't have any, [click here to learn how to get ADS](https://github.com/adshares/ads/wiki/How-to-get-ADS). 
+First, you need to register and confirm your registration via an email. Before you start a new campaign, you have to deposit funds to your account. You can make a deposit using our native ADS coin or over 30 other cryptocurrencies, including Bitcoin, Ethereum, and Litecoin. In case you would like to use ADS coins but don't have any, [click here to learn how to get ADS](https://github.com/adshares/ads/wiki/How-to-get-ADS). 
 
 The next step is selecting the Advertiser's dashboard, where you will find all the campaign settings. The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu, it's necessary to enter some basic information, such as campaign name, max CPM, start/end date, etc. Next, you can set some optional targeting and move on to creating your ads. It's possible to upload banner ads in HTML or jpg, png, and gif formats. You can also use pop-up and pop-under ads. 
 
