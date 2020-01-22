@@ -43,10 +43,8 @@ All events are balanced on an hourly basis, and payments are made instantly, whi
 Log in and click the "Deposit funds" button in the dropdown menu in the top right corner. You can either [make a deposit using our native ADS coin](https://github.com/adshares/ads/wiki/How-to-get-ADS), or use NOWPayments service to make a deposit using Bitcoin, Ethereum or one of over 30 other cryptocurrencies. 
 
 If you prefer to make a deposit using ADS coins click the “Deposit funds” button in the dropdown menu in the upper right corner, then the “Deposit ADS” button and follow the instructions. 
-
 ![Deposit ADS](https://raw.githubusercontent.com/wiki/adshares/adserver/NowPayments1.jpg)
 In case you decide to make a deposit using Bitcoin, Ethereum, Litecoin, or one of over 30 other cryptocurrencies, hit the “Deposit with NOWPayments” button. Once you enter the amount you want to deposit and click “Deposit” you will be redirected to [NowPayments.io](https://nowpayments.io). The minimum amount you can deposit is $25, and the maximum is $1000. If you are depositing ADS coins there is no minimum and maximum amount.
-
 ![Deposit ADS](https://raw.githubusercontent.com/wiki/adshares/adserver/NowPayments2.jpg)
 Please note that it may take up to a few hours to deposit your funds, depending on the cryptocurrency you are using. A notification will be sent via e-mail once the funds have been deposited.
 
@@ -82,10 +80,8 @@ Payments from advertisers are made on an hourly basis, which lets the publisher 
 ### How to use pop-up and pop-under ads ###
 
 Adding pop-up/pop-under ads option has been implemented as one of the steps in the process of adding a new site. After entering all the basic information and going through the targeting options, the publisher needs to activate pop-up/pop-under ads.
-
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup1.jpg)
 Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site. After clicking the “Add site” button, the user is redirected to the main dashboard. In order to activate pop-ups or pop-unders it is necessary to click the name of the site that has been just added, then the “Get code” button, copy the code for the pop-up and/or the pop-under and place it on the website.
-
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup2.jpg)
 After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
 
