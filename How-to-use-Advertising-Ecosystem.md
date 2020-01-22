@@ -32,9 +32,9 @@ Calculating funds. Based on campaign results, the AdPay module decides once per 
 
 First, you need to [join one of the AdServers](https://adshares.net/network) and confirm your registration via an email. Before you start a new campaign, you have to [deposit funds to your account](https://github.com/adshares/adserver/wiki/How-to-use-Advertising-Ecosystem#how-to-deposit-funds-to-your-account). You can make a deposit using our native ADS coin or over 30 other cryptocurrencies, including Bitcoin, Ethereum, and Litecoin. In case you would like to use ADS coins but don't have any, [click here to learn how to get ADS](https://github.com/adshares/ads/wiki/How-to-get-ADS). 
 
-The next step is selecting the Advertiser's dashboard, where you will find all the campaign settings. The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu, it's necessary to enter some basic information, such as campaign name, max CPM, start/end date, etc. Next, you can set some optional targeting and move on to creating your ads. It's possible to upload banner ads in HTML or jpg, png, and gif formats. You can also use pop-up and pop-under ads. 
+The next step is selecting the advertiser's dashboard, where you will find all the campaign settings. The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu, it's necessary to enter some basic information, such as campaign name, max CPM, start/end date, etc. Next, you can set some optional targeting and move on to adding your ads. It's possible to upload banner ads in HTML or jpg, png, and gif formats. You can also use pop-up and pop-under ads. 
 
-Your ads will be displayed on our partners' websites. Once your campaign is up and running, you can check how each of the banners is performing and make some adjustments in case it's needed. In case of banner ad campaigns, we advise using [the most popular banner sizes](https://adshares.net/units).
+Your ads will be displayed on our partners' websites. Once your campaign is up and running, you can check how each of the ads is performing and make some adjustments if needed. In case of banner ad campaigns, we advise using at least 6-8 [most popular banner sizes](https://adshares.net/units) to get the best results.
 
 All events are balanced on an hourly basis, and payments are made instantly, which helps optimize campaign settings.
 
@@ -85,7 +85,7 @@ After adding the code, the pop-ups will be displayed in a separate browser windo
 
 ## How to place an ad unit on a Wordpress website
 
-The code can be generated and placed on a website in a way described above. Additionally, we developed a [plugin](http://adshar.es/wordpress) for WordPress websites, which provides integration with Adshares AdServer for publishers. It makes the implementation even more straightforward and automates the process of placing the code on the website.
+The code can be generated and placed on a website in the way described above, however, we have also developed a [plugin for WordPress websites](http://adshar.es/wordpress) that provides integration with Adshares AdServer. It makes the implementation even more straightforward and automates the process of placing the code on a website.
 
 The installation is very simple. You just need to go to Your Website -> Plugins -> Add New, search for "Adshares" and click "Install Now". There is also an [alternative installation](https://wordpress.org/plugins/adshares/#installation) for those who prefer to use Composer.
 
@@ -99,8 +99,8 @@ In case of high demand for a similar plugin for other popular platforms, we may 
 
 If you want to withdraw funds from the platform account you need to:
 *	Log in to the platform 
-*	Select “Billing & Payments” from the dropdown menu in the upper right corner
-*	Click the “Withdraw Funds” button
+*	Select “Billing & payments” from the dropdown menu in the upper right corner
+*	Click the “Withdraw funds” button
 *	Enter the ADS account address you want to send your funds to. Please double-check if the address is correct
 *	Enter the amount you want to withdraw
 *	Add a message if necessary (e.g. when transferring funds to exchanges)
