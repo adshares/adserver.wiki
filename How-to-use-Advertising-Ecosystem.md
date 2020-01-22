@@ -7,18 +7,18 @@ We have also created a demo website, which showcases how ad banners can be displ
 
 Adshares Advertising Ecosystem is the first 100% decentralized advertising network for programmatic advertising, with AdServers being some of its key components. 
 
-The first step to join the Adshares network as a publisher or as an advertiser is setting up an account on the AdServer. After registering and logging in there are two panels available - one for advertisers and one for publishers. Each of the panels offers a wide range of settings and options. Both, the advertisers and the publishers, also have access to history, as well as to e-mail and password settings. Apart from AdServers the network consists of components listed and described below. 
+The first step to join the Adshares network as a publisher or as an advertiser is setting up an account on one of the AdServers. After registering and logging in there are two panels available - one for advertisers and one for publishers. Each of the panels offers a wide selection of settings and options. Both the advertisers and the publishers, also have access to history, as well as to e-mail and password settings. Apart from AdServers, the network consists of components listed and described below. 
 
 
 ## Key components
 
 ### Advertiser module ###
 
-Defining campaigns, setting campaign budget and targeting. Before launching a campaign the advertiser has to transfer ADS to the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
+Defining campaigns, setting campaign budget and targeting. Before launching a campaign, the advertiser has to deposit ADS coins to the account and provide a minimum amount for a 1-hour campaign. Once all is set, the campaign, along with all related information, is distributed across the network. Based on the results, funds are transferred every hour directly to the publisher.
 
 ### Publisher module ###
 
-Registering websites on which banners will be displayed, generating code to be placed on websites. The module automatically scans the Adshares network in search of ads.
+Registering websites on which banners will be displayed, generating code to be placed on websites. This module automatically scans the network in search of ads.
 
 ### AdSelect module ###
 
@@ -26,17 +26,27 @@ Handling ads display. AdSelect learns based on interaction history, views, payme
 
 ### AdPay module ###
 
-Calculating funds. Based on campaign results, the AdPay module decides once per hour how much should be transferred from the advertiser to the publisher. The transfer is made every hour, and the publisher can withdraw funds instantly. The advertiser sets the total budget for the entire campaign and the maximum budget for a specific event (CPM and CPC).
+Calculating funds. Based on campaign results, the AdPay module decides once per hour how much should be transferred from the advertiser to the publisher. The transfer is made every hour, and the publisher can withdraw funds instantly. The advertiser sets the total budget for the entire campaign and the maximum budget for a specific event.
 
 ## How to use the AdServer – instruction for Advertisers
 
-First, you need to register on the platform and confirm your registration via email. Before you start a new campaign you have to deposit funds to your account. Simply click the "Deposit funds" button in the dropdown menu in the top right corner and follow the instructions. You can either make a deposit using our native ADS coin, or use NOWPayments service to make a deposit using Bitcoin, Ethereum or 30 other cryptocurrencies. If you don't have ADS coins yet, click [here](https://github.com/adshares/ads/wiki/How-to-get-ADS). The next step is the selection of Advertiser's dashboard, where you will find all campaign settings.
+First, you need to register on the platform and confirm your registration via an email. Before you start a new campaign, you have to deposit funds to your account. You can make a deposit using our native ADS coin or over 30 other cryptocurrencies, including Bitcoin, Ethereum, and Litecoin. In case you would like to use ADS coins but don't have any, [click here to learn how to get ADS](https://github.com/adshares/ads/wiki/How-to-get-ADS). 
 
-The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu it's necessary to enter some basic information, such as campaign name, max CPC/CPM, start/end date, etc. Next, you can set some optional targeting, and move on to creating your ad. It's possible to upload ad banners in HTML or jpg, png, and gif formats.
+The next step is selecting the Advertiser's dashboard, where you will find all the campaign settings. The entire process begins with creating a new campaign, choosing settings and uploading ad banners. After clicking the "Create new campaign" button located in the top menu, it's necessary to enter some basic information, such as campaign name, max CPM, start/end date, etc. Next, you can set some optional targeting and move on to creating your ads. It's possible to upload banner ads in HTML or jpg, png, and gif formats. You can also use pop-up and pop-under ads. 
 
-Your ads will be displayed on our partners' websites. Once your campaign is up and running, you can check how each of the banners is performing and make some adjustments to the campaign in case it's needed. To achieve the best results, we advise you to always upload banners in all formats supported by the platform.
+Your ads will be displayed on our partners' websites. Once your campaign is up and running, you can check how each of the banners is performing and make some adjustments in case it's needed. In case of banner ad campaigns, we advise using [the most popular banner sizes](https://adshares.net/units).
 
 All events are balanced on an hourly basis, and payments are made instantly, which helps optimize campaign settings.
+
+### How to deposit funds to your account
+
+Log in and click the "Deposit funds" button in the dropdown menu in the top right corner. You can either [make a deposit using our native ADS coin](https://github.com/adshares/ads/wiki/How-to-get-ADS), or use NOWPayments service to make a deposit using Bitcoin, Ethereum or one of over 30 other cryptocurrencies. 
+
+If you prefer to make a deposit using ADS coins click the “Deposit funds” button in the dropdown menu in the upper right corner, then the “Deposit ADS” button and follow the instructions. In case you decide to make a deposit using Bitcoin, Ethereum, Litecoin, or one of over 30 other cryptocurrencies, hit the “Deposit with NOWPayments” button. Once you enter the amount you want to deposit and click “Deposit” you will be redirected to [NowPayments.io](https://nowpayments.io). The minimum amount you can deposit is $25, and the maximum is $1000. If you are depositing ADS coins there is no minimum and maximum amount.
+
+Please note that it may take up to a few hours to deposit your funds, depending on the cryptocurrency you are using. A notification will be sent via e-mail once the funds have been deposited.
+
+Here’s the full list of cryptocurrencies that can be used to make a deposit via NOWPayments gateway: Bitcoin (BTC), Zcash (ZEC), Litecoin (LTC), Verge (XVG), Bitcoin Cash (BCH), TRON (TRX), DigiByte (DGB), Horizen (ZEN), TrueUSD (TUSD), EOS (EOS), FunFair (FUN), DigixDAO (DGD), GAS (GAS), Ethereum (ETH), Groestlcoin (GRS), Bitcoin Gold (BTG), BNBMainnet (BNBMAINNET), Stellar (XLM), DASH (DASH), Waves (WAVES), Cardano (ADA), Ripple (XRP), Monero (XMR), BinanceCoin (BNB), NEO (NEO), Zcoin (XZC), Paxos (PAX), Bitcoin Diamond (BCD), Decred (DCR), Tether (USDTERC20), Tael (WABI), QTUM (QTUM), Huobi Token (HT), Basic Attention Token (BAT), Komodo (KMD), BEAM (BEAM).
 
 ### How to launch a conversion-based ad campaign
 
@@ -47,15 +57,15 @@ If you want to run an ad campaign based on the CPA model, please refer to the [f
 
 ### How to place an ad unit on a website ###
 
-Once you register and confirm your registration via email, you need to select "Publisher" in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to place banner ads on. 
+Once you register and confirm your registration via email, you need to click the "Publisher" button in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to use as an advertising platform. 
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select banner ad categories that you don’t want to display on your site. If you don’t exclude any categories, all available ads will be displayed on your site. You can also exclude specific banner ad types. Once you have selected all the exclusions, you can move on to setting the ad unit size. If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick the desired sizes. 
+Next, you need to select banner ad categories that you don’t want to display on your site. If you don’t exclude any categories, all available ads will be displayed on your site. You can also exclude specific banner ad types. Once you have selected all the exclusions, you can move on to setting the ad unit size. If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. 
 
 ![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.jpg)
 
-Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button you will be redirected to the main dashboard. 
+Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 
@@ -83,7 +93,7 @@ Once the plugin is installed, all you need to do is type in AdServer url address
 
 ![WordPress](https://raw.githubusercontent.com/wiki/adshares/adserver/wordpress.png)
 
-In case of a high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be interested in such a plugin, please get in touch with us.
+In case of high demand for a similar plugin for other popular platforms, we may consider creating dedicated plugins. If you own a website based on a popular platform and would be interested in such a plugin, please get in touch with us.
 
 ## How to withdraw ADS coins from the platform
 
@@ -96,12 +106,12 @@ If you want to withdraw funds from the platform account you need to:
 *	Add a message if necessary (e.g. when transferring funds to exchanges)
 *	Click the “Withdraw” button
 
-Once you send the transfer you will receive a confirmation link via email. Please remember to click the link within one hour, otherwise, the withdrawal will be canceled. Once the transfer is confirmed, it should take up to 15 minutes. It may take longer in case you’re depositing your funds to an exchange.
+Once you send the transfer, you will receive a confirmation link via email. Please remember to click the link within one hour, otherwise, the withdrawal will be cancelled. Once the transfer is confirmed, it should take up to 15 minutes. It may take longer in case you’re depositing your funds to an exchange.
 
 [Click here](https://github.com/adshares/ads/wiki/How-to-get-ADS#cryptocurrency-exchanges) to learn more about exchanges supporting ADS coins.
 
 
 ***
 
-**Please remember that it is necessary to include a message when transferring ADS coins TO a cryptocurrency exchange. The message to be copy-pasted is always provided by the exchange – please see a relevant part of the deposit section on your trading platform. It is not necessary to include a message when transferring ADS coins to your ADS Wallet or your ADS account on the platform.**
+**Please remember that it is necessary to include a message (aka payment ID/memo) when transferring ADS coins TO a cryptocurrency exchange. Exchanges provide the message to be copy-pasted – please see a relevant part of the deposit section on your trading platform. It is not necessary to include a message when transferring ADS coins to your ADS Wallet or your ADS account on the platform.**
  
