@@ -1,4 +1,10 @@
-`/etc/nginx/sites-enabled/YOUR-SITE`
+Ad blockers can be circumvent by replacing a server address which hosts ad units' script.
+This operation demands changes in server's configuration.
+
+Below is an example for the nginx server.
+This excerpt from configuration has a proxy defined for script `main.js`.
+The `main.js` script is responsible for adding ads on page.
+
 ```
 # can be put in /etc/nginx/nginx.conf if you use multiple virtual servers
 proxy_cache_path  /tmp/ads-cache  levels=1:2    keys_zone=ads:1m    inactive=24h  max_size=10m;
@@ -20,11 +26,21 @@ server {
 }
 ```
 
-Then you need to modify adunit code ad replace script src with locally served version e.g.
+Typically the configuration can be found in `/etc/nginx/sites-enabled/YOUR-SITE` or `/etc/nginx/conf.d/*.conf` file.
+The `ADSERVER_DOMAIN` must be replaced with the valid domain.
+The adserver's domain can be obtained from common code for ad units.
+It is available on the site's details page after clicking **Get code** button.
+
 ```
-<script type="text/javascript" src="https://YOUR-SITE/main.js" async></script>
+<!-- Common code for all ad units, should be inserted into head section -->
+<script type="text/javascript" src="https://ADSERVER_DOMAIN/main.js" async></script>
+<!-- End of common code -->
 ```
-OR simply
+The adserver's domain can be replaced with the publisher's site name, e.g.
+```
+<script type="text/javascript" src="https://example.com/main.js" async></script>
+```
+or left empty
 ```
 <script type="text/javascript" src="/main.js" async></script>
 ```
