@@ -63,7 +63,7 @@ Once you register and confirm your registration via email, you need to click the
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select ad categories that you don’t want to display on your site. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. 
+Next, you need to select ad categories you don’t want to display on your site. These settings apply both to the banner ads  and the pop-ups/pop-unders. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. A detailed description of this section is available [here](http://adshar.es/wordpress)
 
 ![Exclusions](https://raw.githubusercontent.com/wiki/adshares/adserver/exclusions.jpg)
 
