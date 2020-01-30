@@ -59,11 +59,11 @@ If you want to run an ad campaign based on the CPA model, please refer to the [f
 
 ### How to place an ad unit on a website ###
 
-Once you register and confirm your registration via email, you need to click the "Publisher" button in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and define the site you want to use as an advertising platform. 
+Once you register and confirm your registration via email, you need to click the "Publisher" button in the upper left corner. Next, you have to click the "Add new site" button located in the upper right corner and enter some basic information about the site you want to add. 
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select banner ad categories that you don’t want to display on your site. If you don’t exclude any categories, all available ads will be displayed on your site. You can also exclude specific banner ad types. Once you have selected all the exclusions, you can move on to setting the ad unit size. If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. 
+Next, you need to select banner ad categories that you don’t want to display on your site. If you don’t exclude any categories, all available ads will be displayed on your site. Once you select all the exclusions, you can move on to setting the ad unit size. If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. 
 
 ![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.jpg)
 
