@@ -67,9 +67,8 @@ Next, you need to select ad categories you don’t want to display on your site.
 
 ![Exclusions](https://raw.githubusercontent.com/wiki/adshares/adserver/exclusions.jpg)
 
-Once you select all the exclusions, you can move on to setting the ad unit size. 
-If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. 
-Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
+After selecting all the exclusions and going through the pop-up ads setting you can move on to setting banner ads sizes. 
+If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 
