@@ -63,11 +63,11 @@ Once you register and confirm your registration via email, you need to click the
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select banner ad categories that you don’t want to display on your site. If you don’t exclude any categories, all available ads will be displayed on your site. Once you select all the exclusions, you can move on to setting the ad unit size. 
+Next, you need to select ad categories that you don’t want to display on your site. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. 
 
 ![Exclusions](https://raw.githubusercontent.com/wiki/adshares/adserver/exclusions.jpg)
-![Step2](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher2.jpg)
 
+Once you select all the exclusions, you can move on to setting the ad unit size. 
 If you want to generate more than one ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. 
 Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
 
