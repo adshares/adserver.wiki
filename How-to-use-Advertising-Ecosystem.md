@@ -73,16 +73,15 @@ Once you go through the exclusions, you can move on to pop-up/pop-under ads sett
 
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup1.jpg)
 
-Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site, which is the last part of the process of adding a new site. Please find a detailed description below. Pop-ups/pop-unders will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user in the previous step. 
+Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site, which is the last part of the process of adding a new site. A detailed description is available below. Pop-ups/pop-unders will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user in the previous step. After selecting all the exclusions and going through the pop-up ads settings you can move on to banner ads sizes.
 
-![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup2.jpg)
-
-After selecting all the exclusions and going through the pop-up ads setting you can move on to setting banner ads sizes. 
-If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
+![Banner ads](https://raw.githubusercontent.com/wiki/adshares/adserver/banner_ad_sizes.jpg)
+ 
+If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and select other sizes. Once you are done, please move on to summary, check if all the settings are correct and publish the site. Next, you need to get the code and add it to your site. 
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 
-Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
+Once you click the “Add site” button, you will be redirected to the main dashboard. Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
 
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
