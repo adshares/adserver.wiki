@@ -83,7 +83,7 @@ If you want to generate more than one banner ad unit, please click the “Create
 
 Once you click the “Add site” button, you will be redirected to the main dashboard. Please click the site you have just added, then the "Get the ad codes" button, and place each piece of code in the relevant section of your site. 
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/ad_codes_selection.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/ad_codes_selection.jpg)
 
 Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
 
