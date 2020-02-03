@@ -81,7 +81,7 @@ If you want to generate more than one banner ad unit, please click the “Create
 
 ![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
 
-Once you click the “Add site” button, you will be redirected to the main dashboard. Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
+Once you click the “Add site” button, you will be redirected to the main dashboard. Please click the site you have just added, then the "Get the ad codes" button, and place each piece of code in the relevant section of your site. 
 
 ![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
 
