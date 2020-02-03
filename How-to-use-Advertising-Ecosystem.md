@@ -63,20 +63,9 @@ Once you register and confirm your registration via email, you need to click the
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select ad categories you don’t want to display on your site. These settings apply both to the banner ads  and the pop-ups/pop-unders. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. A detailed description of this section is available [here](https://github.com/adshares/adserver/wiki/How-to-use-Advertising-Ecosystem#how-to-use-pop-up-and-pop-under-ads)
+Next, you need to select ad categories you don’t want to display on your site. These settings apply both to the banner ads  and the pop-ups/pop-unders. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. 
 
 ![Exclusions](https://raw.githubusercontent.com/wiki/adshares/adserver/exclusions.jpg)
-
-After selecting all the exclusions and going through the pop-up ads setting you can move on to setting banner ads sizes. 
-If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
-
-![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
-
-Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
-
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
-
-Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
 
 ### How to use pop-up and pop-under ads ###
 
@@ -89,6 +78,17 @@ Once the site is added, it is necessary to get the pop-up and/or pop-under ad co
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup2.jpg)
 
 After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
+
+After selecting all the exclusions and going through the pop-up ads setting you can move on to setting banner ads sizes. 
+If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
+
+![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
+
+Please click the site you have just added, then the "Get code" button, copy the code for each of the ad units and place it on your website. 
+
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
+
+Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
 
 ## How to place an ad unit on a Wordpress website
 
