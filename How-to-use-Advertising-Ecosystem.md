@@ -63,21 +63,19 @@ Once you register and confirm your registration via email, you need to click the
 
 ![Step1](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher1.jpg)
 
-Next, you need to select ad categories you don’t want to display on your site. These settings apply both to the banner ads  and the pop-ups/pop-unders. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. 
+Next, you need to select ad categories you don’t want to display on your site. These settings apply both to the banner ads  and the pop-ups/pop-unders. If you decide not to exclude any categories, all available ads will be displayed on your site - e.g. gambling, crypto, investment. 
 
 ![Exclusions](https://raw.githubusercontent.com/wiki/adshares/adserver/exclusions.jpg)
 
 ### How to use pop-up and pop-under ads ###
 
-Adding pop-up/pop-under ads option has been implemented as one of the steps in the process of adding a new site. After entering all the basic information and going through the targeting options, the publisher needs to activate pop-up/pop-under ads.
+Once you go through the exclusions, you can move on to pop-up/pop-under ads settings. Activating these ads lets publishers generate higher revenue.  
 
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup1.jpg)
 
-Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site. After clicking the “Add site” button, the user is redirected to the main dashboard. In order to activate pop-ups or pop-unders it is necessary to click the name of the site that has been just added, then the “Get code” button, copy the code for the pop-up and/or the pop-under and place it on the website.
+Once the site is added, it is necessary to get the pop-up and/or pop-under ad code and place it on the site, which is the last part of the process of adding a new site. Please find a detailed description below. Pop-ups/pop-unders will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user in the previous step. 
 
 ![Pop-ups](https://raw.githubusercontent.com/wiki/adshares/adserver/popup2.jpg)
-
-After adding the code, the pop-ups will be displayed in a separate browser window. The content of ads that will be displayed is determined by the content type selection made by the user a few steps earlier.
 
 After selecting all the exclusions and going through the pop-up ads setting you can move on to setting banner ads sizes. 
 If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and pick other sizes. Please check if all settings are correct and publish the site. Next, you need to get your code. Once you click the “Publish site” button, you will be redirected to the main dashboard. 
