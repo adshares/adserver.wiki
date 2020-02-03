@@ -79,11 +79,11 @@ Once the site is added, it is necessary to get the pop-up and/or pop-under ad co
  
 If you want to generate more than one banner ad unit, please click the “Create new ad unit” button in the bottom part of the site and select other sizes. Once you are done, please move on to summary, check if all the settings are correct and publish the site. Next, you need to get the code and add it to your site. 
 
-![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/publisher5.jpg)
+![Step5](https://raw.githubusercontent.com/wiki/adshares/adserver/get_code.jpg)
 
 Once you click the “Add site” button, you will be redirected to the main dashboard. Please click the site you have just added, then the "Get the ad codes" button, and place each piece of code in the relevant section of your site. 
 
-![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/code.png)
+![Code](https://raw.githubusercontent.com/wiki/adshares/adserver/ad_codes_selection.png)
 
 Payments from advertisers are made on an hourly basis, which lets the publisher see the immediate effects of campaigns and withdraw funds right away.
 
