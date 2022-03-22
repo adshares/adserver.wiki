@@ -1,4 +1,5 @@
-Put following script into `image` feature
+Put following script into `image` feature.
+Remember to fill out your payout address
 
 ```
 let config = {
