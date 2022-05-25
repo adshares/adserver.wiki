@@ -4,7 +4,7 @@ Upload your HTML banner as a zip archive with a standard folder structure about 
 
 ## Folder Structure
 
-![css, img and fonts folder plus 'index.html' file](/folder_structure.png "zip folder contents")
+![css, img and fonts folder plus 'index.html' file](/folder_structure.jpg "zip folder contents")
 
 Place your images inside img folder, your css styling files inside css folder and files with fonts inside fonts.
 
