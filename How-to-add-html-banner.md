@@ -1,14 +1,30 @@
 # Adding an HTML Banner
 
-Upload your HTML banner as a zip archive with a standard folder structure about which you can read below.
+There are two options for adding an HTML campaign banner. 
 
-## Folder Structure
+### Adding an HTML Banner to an Existing Campaign
 
-![css, img and fonts folder plus 'index.html' file](/folder_structure.jpg "zip folder contents")
+You can choose one of your existing campaigns by clicking its name on the `My campaigns` list. A tab with the campaign info opens, click link `Add new advertisement` which leads to the `Upload ads tab`. Choose `Add new advertisement`, a block with upload options will appear.
+
+### Adding an HTML Banner as a New Campaign
+
+You can add a brand new campaign by pushing a 'Create new campaign' button on the right-hand side of the top toolbar or by clicking `Create new campaign` link at the bottom of your campaigns list. After filling all the necessary targeting information a block with upload options will appear.
+
+## Ads Upload
+
+In the `Upload ads` block from `Ad type` dropdown menu choose `Html` option and from `Size` menu a size of your banner.
+
+Upload your HTML banner as a zip archive with a standard folder structure. You can do it by dragging the zip folder and dropping it inside the `Drag & Drop` spot or by clicking `Browse` and choosing a zip archive in file explorer. 
+
+Push `Save & continue` button to save the advertisement. You can also `Save as draft` and finish ad editing later or choose `Delete ad unit` to discard changes.
+
+### Folder Structure
+
+![css, img and fonts folder plus 'index.html' file](https://raw.githubusercontent.com/wiki/adshares/adserver/folder_structure.jpg "zip folder contents")
 
 Place your images inside img folder, your css styling files inside css folder and files with fonts inside fonts.
 
-## Index File
+### Index File
 
 Your index file should have a [valid HTML structure], with links to your styling sheets (e.g. 'main.css'). 
 ```
