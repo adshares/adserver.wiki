@@ -8,7 +8,7 @@ You can choose one of your existing campaigns by clicking its name on the `My ca
 
 ### Adding an HTML Banner as a New Campaign
 
-You can add a brand new campaign by pushing a 'Create new campaign' button on the right-hand side of the top toolbar or by clicking `Create new campaign` link at the bottom of your campaigns list. After filling all the necessary targeting information a block with upload options will appear.
+You can add a brand new campaign by pushing a `Create new campaign` button on the right-hand side of the top toolbar or by clicking `Create new campaign` link at the bottom of your campaigns list. After filling all the necessary targeting information a block with upload options will appear.
 
 ## Ads Upload
 
@@ -20,9 +20,9 @@ Push `Save & continue` button to save the advertisement. You can also `Save as d
 
 ### Folder Structure
 
-![css, img and fonts folder plus 'index.html' file](https://raw.githubusercontent.com/wiki/adshares/adserver/folder_structure.jpg "zip folder contents")
-
 Place your images inside img folder, your css styling files inside css folder and files with fonts inside fonts.
+
+![css, img and fonts folder plus 'index.html' file](https://raw.githubusercontent.com/wiki/adshares/adserver/folder_structure.jpg "zip folder contents")
 
 ### Index File
 
