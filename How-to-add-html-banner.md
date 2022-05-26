@@ -1,6 +1,5 @@
-# Adding an HTML Banner
 
-There are two options for adding an HTML campaign banner. 
+With our Adserver you have the opportunity to upload banners in form of HTML files with CSS files, animations, images (only local assets can be used and not links to outside sources) and basic JavaScript. 
 
 ### Adding an HTML Banner to an Existing Campaign
 
@@ -12,7 +11,7 @@ You can add a brand new campaign by pushing a `Create new campaign` button on th
 
 ## Ads Upload
 
-In the `Upload ads` block from `Ad type` dropdown menu choose `Html` option and from `Size` menu a size of your banner.
+In the `Upload ads` block from `Ad type` dropdown menu choose `Html` option. If file name includes size of your banner the Adserver will detect it and set automatically, otherwise pick the right size from the `Size` drop-down menu.
 
 Upload your HTML banner as a zip archive with a standard folder structure. You can do it by dragging the zip folder and dropping it inside the `Drag & Drop` spot or by clicking `Browse` and choosing a zip archive in file explorer. 
 
