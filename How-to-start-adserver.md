@@ -1,6 +1,6 @@
 ## Requirements
 
-**We strongly recommend using DNS with traffic proxy and DDoS protection (e.g. [Cloudflare](https://www.cloudflare.com/))**
+**We strongly recommend using DNS with traffic proxy and DDoS protection (e.g. [Cloudflare](https://www.cloudflare.com/)).**
 
 ### Setup requirements: 
 
