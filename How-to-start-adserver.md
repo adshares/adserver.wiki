@@ -1,8 +1,8 @@
 ## Requirements
 
-### Setup requirements: 
-
 **We strongly recommend using DNS with traffic proxy and DDoS protection (e.g. [Cloudflare](https://www.cloudflare.com/))**
+
+### Setup requirements: 
 
 * Domain with 3 subdomains:
   * Frontend domain (default: `panel.example.com`)
