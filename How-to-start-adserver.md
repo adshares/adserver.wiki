@@ -28,9 +28,6 @@
 * Storage: **SSD**, **500 GB**, _heavily depends on traffic_
 * CPU: **x64**, **4 cores**
 
-
-
-
 ## Installation
 
 1. Install [Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html) (locally)
@@ -56,6 +53,7 @@
                  - adpay
                  - adcontroller
 
+1. Go to the AdPanel (`https://panel.example.com`), create an administrator account and complete the setup.
 
 ### Technical info
 
