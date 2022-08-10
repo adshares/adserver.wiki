@@ -63,7 +63,7 @@ There are six modules:
 * **[AdPanel](https://github.com/adshares/adpanel)** - frontend UI 
 * **[AdController](https://github.com/adshares/adcontroller)** - control panel to manage and monitor all modules
 * **[AdSelect](https://github.com/adshares/adselect)** - module that handles ad selection for publishers (db: elasticsearch) 
-* **[AdPay](https://github.com/adshares/adpay)** - module that calculate payments for each ad impressions (db: mysql) 
+* **[AdPay](https://github.com/adshares/adpay)** - module that calculate payments for each ad impression (db: mysql) 
 * **[AdUser](https://github.com/adshares/aduser)** - module that provides context info about request (db: mysql) 
 * **[AdServer](https://github.com/adshares/adserver)** - module that manages all processes and communicates with other modules, ADS blockchain and other adservers (db:mysql) 
 
