@@ -69,7 +69,7 @@ There are six modules:
 
 ## Updates
 
-To update AdServer modules use Ansible with the same adservice role, just set `deploy: true`. You can also limit modules to perform partial update.
+To update AdServer modules use Ansible with the same adservice role, just set `deploy: true`. You can also limit list of modules to perform partial update.
 
     - hosts: my-server
       roles:
