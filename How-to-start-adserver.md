@@ -31,11 +31,11 @@
 ## Installation
 
 1. Install [Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html) (locally)
-1. Install [Adshares adservice role](https://galaxy.ansible.com/adshares/adservice)
+1. Install [Adshares adservice role](https://galaxy.ansible.com/adshares/adservice) (locally)
 
     `ansible-galaxy install adshares.adservice`
 
-1. Use example playbook to install AdServer modules; all available variables you can find here: https://github.com/adshares/ansible-role-adservice
+1. Use example playbook to install AdServer modules (locally); all available variables you can find here: https://github.com/adshares/ansible-role-adservice#role-variables
 
         - hosts: my-server
            roles:
